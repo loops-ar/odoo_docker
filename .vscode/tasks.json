@@ -4,9 +4,9 @@
     {
       "label": "init docker",
       "type": "shell",
-      "command": "docker compose up -d && sleep 2",
+      "command": "docker compose up -d --build && sleep 2",
       "windows": {
-        "command": "docker compose up -d && timeout /t 2 > nul"
+        "command": "docker compose up -d --build && timeout /t 2 > nul"
       }
     },
     {
